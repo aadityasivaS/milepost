@@ -33,7 +33,7 @@ export function OverviewPage() {
   if (!ready) {
     return (
       <div className="flex min-h-[60vh] items-center justify-center">
-        <GlassCard blur={8} tint={0.28} className="pointer-events-auto px-6 py-4">
+        <GlassCard live blur={8} tint={0.28} className="pointer-events-auto px-6 py-4">
           <p className="font-editorial text-lg italic text-[#95B2B0]">Opening your yearbook…</p>
         </GlassCard>
       </div>
@@ -211,6 +211,7 @@ export function OverviewPage() {
             originName={placeMap.get(j.originPlaceId)?.name ?? "Unknown"}
             destinationName={placeMap.get(j.destinationPlaceId)?.name ?? "Unknown"}
             geekMode={geekMode}
+            live
             compact
             selected={mapSelectedJourneyId === j.id}
             onSelect={() => {

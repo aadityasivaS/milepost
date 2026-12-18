@@ -56,6 +56,7 @@ export function JournalPage() {
     <div className="mx-auto max-w-5xl space-y-5">
       {/* Floating Header & Filter GlassCard */}
       <GlassCard
+        live
         blur={8}
         tint={0.28}
         className="pointer-events-auto rounded-[24px] border border-[#95B2B0]/25 p-5"
@@ -147,6 +148,7 @@ export function JournalPage() {
       {/* Journey GlassCard List */}
       {filtered.length === 0 ? (
         <GlassCard
+          live
           blur={8}
           tint={0.28}
           className="pointer-events-auto rounded-[24px] border border-[#95B2B0]/25 py-12 text-center"

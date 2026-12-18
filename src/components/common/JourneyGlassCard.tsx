@@ -3,7 +3,10 @@ import { ArrowRight, Edit3, Trash2 } from "lucide-react";
 import { GlassButton, GlassCard } from "@/components/liquid-glass";
 import { ModeIcon } from "@/components/common/ModeIcon";
 import { formatCalendarDate } from "@/domain/calculations/dates";
-import { formatDistanceKm, formatDurationMinutes } from "@/domain/calculations/geo";
+import {
+  formatDistanceKm,
+  formatDurationMinutes,
+} from "@/domain/calculations/geo";
 import { MODE_META, STATUS_META } from "@/domain/constants";
 import type {
   BoatDetails,
@@ -19,7 +22,7 @@ export function JourneyGlassCard({
   originName,
   destinationName,
   geekMode = false,
-  live = false,
+  live = true,
   compact = false,
   selected = false,
   onSelect,
@@ -39,7 +42,9 @@ export function JourneyGlassCard({
 }) {
   const modeMeta = MODE_META[journey.mode];
   const statusMeta = STATUS_META[journey.status];
-  const geekSummary = geekMode ? getGeekSummary(journey.mode, journey.geekDetails) : null;
+  const geekSummary = geekMode
+    ? getGeekSummary(journey.mode, journey.geekDetails)
+    : null;
 
   return (
     <GlassCard
@@ -88,12 +93,15 @@ export function JourneyGlassCard({
           </Link>
 
           {/* Distance / Duration when actually present */}
-          {(journey.distanceKm !== undefined || journey.durationMinutes !== undefined) && (
+          {(journey.distanceKm !== undefined ||
+            journey.durationMinutes !== undefined) && (
             <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[11px] text-[#95B2B0]">
               {journey.distanceKm !== undefined && (
                 <span>
                   {formatDistanceKm(journey.distanceKm)}
-                  {journey.distanceBasis === "great_circle_estimate" ? " (est.)" : ""}
+                  {journey.distanceBasis === "great_circle_estimate"
+                    ? " (est.)"
+                    : ""}
                 </span>
               )}
               {journey.durationMinutes !== undefined && (
@@ -144,16 +152,23 @@ export function JourneyGlassCard({
 
 function getGeekSummary(
   mode: TransportMode,
-  details?: FlightDetails | TrainDetails | RoadDetails | BoatDetails
+  details?: FlightDetails | TrainDetails | RoadDetails | BoatDetails,
 ): string | null {
   if (!details) return null;
   if (mode === "flight") {
     const f = details as FlightDetails;
-    return [f.airline, f.flightNumber, f.aircraftType].filter(Boolean).join(" · ") || null;
+    return (
+      [f.airline, f.flightNumber, f.aircraftType].filter(Boolean).join(" · ") ||
+      null
+    );
   }
   if (mode === "train") {
     const t = details as TrainDetails;
-    return [t.operator, t.trainNumber, t.trainName, t.coachClass].filter(Boolean).join(" · ") || null;
+    return (
+      [t.operator, t.trainNumber, t.trainName, t.coachClass]
+        .filter(Boolean)
+        .join(" · ") || null
+    );
   }
   if (mode === "road_trip") {
     const r = details as RoadDetails;
@@ -162,8 +177,10 @@ function getGeekSummary(
   }
   if (mode === "boat") {
     const b = details as BoatDetails;
-    return [b.operator, b.vesselName, b.vesselType].filter(Boolean).join(" · ") || null;
+    return (
+      [b.operator, b.vesselName, b.vesselType].filter(Boolean).join(" · ") ||
+      null
+    );
   }
   return null;
 }
-
