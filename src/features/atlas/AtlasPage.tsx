@@ -75,7 +75,7 @@ export function AtlasPage() {
     <div className="flex min-h-[calc(100dvh-10rem)] flex-col justify-between gap-4 lg:min-h-[calc(100dvh-9rem)] lg:flex-row lg:items-start">
       {/* Floating Filter Strip (top-left, map remains open underneath) */}
       <GlassCard
-        blur={10}
+        blur={8}
         tint={0.28}
         className="pointer-events-auto flex flex-wrap items-center gap-2.5 rounded-[22px] border border-[#95B2B0]/25 p-3"
       >
@@ -193,7 +193,7 @@ export function AtlasPage() {
                       <Link key={j.id} to={`/journal/${j.id}`} className="block rounded-xl">
                         <GlassCard
                           material="clear"
-                          blur={10}
+                          blur={8}
                           tint={0.26}
                           className="rounded-xl border border-[#95B2B0]/30 p-3 transition-colors hover:border-[#C6EBBE]/60"
                         >

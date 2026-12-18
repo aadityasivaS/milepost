@@ -33,7 +33,7 @@ export function OverviewPage() {
   if (!ready) {
     return (
       <div className="flex min-h-[60vh] items-center justify-center">
-        <GlassCard blur={10} tint={0.28} className="pointer-events-auto px-6 py-4">
+        <GlassCard blur={8} tint={0.28} className="pointer-events-auto px-6 py-4">
           <p className="font-editorial text-lg italic text-[#95B2B0]">Opening your yearbook…</p>
         </GlassCard>
       </div>
@@ -45,7 +45,7 @@ export function OverviewPage() {
       <div className="flex min-h-[72vh] items-center justify-center">
         <GlassCard
           live
-          blur={10}
+          blur={8}
           tint={0.28}
           className="pointer-events-auto max-w-xl rounded-[28px] border border-[#95B2B0]/25 p-8 text-center sm:p-10"
         >
@@ -91,7 +91,7 @@ export function OverviewPage() {
       {/* Left Floating Summary GlassCard — leaves center/top of map open */}
       <GlassCard
         live
-        blur={3}
+        blur={8}
         tint={0.28}
         className="pointer-events-auto w-full rounded-[26px] border border-[#95B2B0]/25 p-6 lg:max-w-[430px]"
       >

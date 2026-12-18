@@ -39,7 +39,7 @@ export function StatisticsPage() {
     <div className="mx-auto max-w-6xl space-y-5">
       {/* Header GlassCard */}
       <GlassCard
-        blur={10}
+        blur={8}
         tint={0.28}
         className="pointer-events-auto rounded-[24px] border border-[#95B2B0]/25 p-5"
       >
@@ -122,7 +122,7 @@ export function StatisticsPage() {
 
       {/* Monthly activity chart */}
       <GlassCard
-        blur={10}
+        blur={8}
         tint={0.28}
         className="pointer-events-auto rounded-[24px] border border-[#95B2B0]/25 p-6"
       >
@@ -178,7 +178,7 @@ export function StatisticsPage() {
           How far does {formatDistanceKm(stats.distance.totalKm)} reach?
         </h2>
         <div className="mt-5 grid gap-4 sm:grid-cols-3">
-          <GlassCard blur={10} tint={0.28} className="rounded-2xl border border-[#95B2B0]/30 p-4">
+          <GlassCard blur={8} tint={0.28} className="rounded-2xl border border-[#95B2B0]/30 p-4">
             <Globe className="size-5 text-[#647AA3]" strokeWidth={1.6} />
             <div className="mt-3 font-editorial text-3xl tabular-nums text-[#C6EBBE]">
               {stats.comparisons.earthCircumferences.toFixed(2)}×
@@ -187,7 +187,7 @@ export function StatisticsPage() {
               Around Earth&apos;s equator ({EARTH_CIRCUMFERENCE_KM.toLocaleString()} km)
             </p>
           </GlassCard>
-          <GlassCard blur={10} tint={0.28} className="rounded-2xl border border-[#95B2B0]/30 p-4">
+          <GlassCard blur={8} tint={0.28} className="rounded-2xl border border-[#95B2B0]/30 p-4">
             <Moon className="size-5 text-[#95B2B0]" strokeWidth={1.6} />
             <div className="mt-3 font-editorial text-3xl tabular-nums text-[#F0F4F8]">
               {(stats.comparisons.earthToMoonOneWay * 100).toFixed(2)}%
@@ -196,7 +196,7 @@ export function StatisticsPage() {
               Of a one-way trip to the Moon ({EARTH_MOON_DISTANCE_KM.toLocaleString()} km)
             </p>
           </GlassCard>
-          <GlassCard blur={10} tint={0.28} className="rounded-2xl border border-[#95B2B0]/30 p-4">
+          <GlassCard blur={8} tint={0.28} className="rounded-2xl border border-[#95B2B0]/30 p-4">
             <Sun className="size-5 text-[#C6EBBE]" strokeWidth={1.6} />
             <div className="mt-3 font-editorial text-3xl tabular-nums text-[#F0F4F8]">
               {(stats.comparisons.earthToSunOneWay * 100).toFixed(4)}%
@@ -211,7 +211,7 @@ export function StatisticsPage() {
       {/* Highlights */}
       <div className="grid gap-4 md:grid-cols-2">
         <GlassCard
-          blur={10}
+          blur={8}
           tint={0.28}
           className="pointer-events-auto rounded-[24px] border border-[#95B2B0]/25 p-5"
         >
@@ -240,7 +240,7 @@ export function StatisticsPage() {
         </GlassCard>
 
         <GlassCard
-          blur={10}
+          blur={8}
           tint={0.28}
           className="pointer-events-auto rounded-[24px] border border-[#95B2B0]/25 p-5"
         >
@@ -296,7 +296,7 @@ export function StatisticsPage() {
               items={stats.geek.vessels}
             />
             <GlassCard
-              blur={10}
+              blur={8}
               tint={0.28}
               className="pointer-events-auto rounded-[22px] border border-[#95B2B0]/25 p-5"
             >
@@ -316,7 +316,7 @@ export function StatisticsPage() {
         </section>
       ) : (
         <GlassCard
-          blur={10}
+          blur={8}
           tint={0.28}
           className="pointer-events-auto flex flex-wrap items-center justify-between gap-3 rounded-[22px] border border-[#95B2B0]/25 px-5 py-4"
         >
@@ -350,7 +350,7 @@ function MetricTile({
 }) {
   return (
     <GlassCard
-      blur={10}
+      blur={8}
       tint={0.28}
       className="pointer-events-auto rounded-[22px] border border-[#95B2B0]/25 p-5"
     >
@@ -372,7 +372,7 @@ function MetricTile({
 function RankingCard({ title, items }: { title: string; items: RankingItem[] }) {
   return (
     <GlassCard
-      blur={10}
+      blur={8}
       tint={0.28}
       className="pointer-events-auto rounded-[22px] border border-[#95B2B0]/25 p-5"
     >

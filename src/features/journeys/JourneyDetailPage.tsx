@@ -44,7 +44,7 @@ export function JourneyDetailPage() {
   if (!journey) {
     return (
       <div className="flex min-h-[50vh] items-center justify-center">
-        <GlassCard blur={10} tint={0.28} className="pointer-events-auto p-8 text-center">
+        <GlassCard blur={8} tint={0.28} className="pointer-events-auto p-8 text-center">
           <p className="font-editorial text-2xl text-[#F0F4F8]">Journey not found</p>
           <div className="mt-4">
             <GlassButton size="md" material="clear" asChild>
@@ -158,7 +158,7 @@ export function JourneyDetailPage() {
       {/* Main Journey GlassCard */}
       <GlassCard
         live
-        blur={10}
+        blur={8}
         tint={0.28}
         className="pointer-events-auto rounded-[28px] border border-[#95B2B0]/25 p-6 sm:p-8"
       >
@@ -245,7 +245,7 @@ export function JourneyDetailPage() {
       {geekMode ? (
         detailEntries.length > 0 ? (
           <GlassCard
-            blur={10}
+            blur={8}
             tint={0.28}
             className="pointer-events-auto rounded-[24px] border border-[#95B2B0]/25 p-6"
           >
@@ -268,7 +268,7 @@ export function JourneyDetailPage() {
           </GlassCard>
         ) : (
           <GlassCard
-            blur={10}
+            blur={8}
             tint={0.28}
             className="pointer-events-auto rounded-[22px] border border-[#95B2B0]/25 p-5 text-xs text-[#95B2B0]"
           >
@@ -286,7 +286,7 @@ export function JourneyDetailPage() {
       ) : (
         journey.geekDetails && (
           <GlassCard
-            blur={10}
+            blur={8}
             tint={0.28}
             className="pointer-events-auto flex items-center justify-between rounded-[22px] border border-[#95B2B0]/25 px-5 py-3 text-xs text-[#95B2B0]"
           >

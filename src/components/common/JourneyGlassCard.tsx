@@ -44,7 +44,7 @@ export function JourneyGlassCard({
   return (
     <GlassCard
       live={live}
-      blur={10}
+      blur={8}
       tint={selected ? 0.34 : 0.26}
       onClick={onSelect}
       className={`pointer-events-auto rounded-[22px] border text-[#F0F4F8] transition-all ${

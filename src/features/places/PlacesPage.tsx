@@ -70,7 +70,7 @@ export function PlacesPage() {
     <div className="mx-auto max-w-6xl space-y-5">
       {/* Floating Header GlassCard */}
       <GlassCard
-        blur={10}
+        blur={8}
         tint={0.28}
         className="pointer-events-auto rounded-[24px] border border-[#95B2B0]/25 p-5"
       >
@@ -101,7 +101,7 @@ export function PlacesPage() {
 
       {filteredPlaces.length === 0 ? (
         <GlassCard
-          blur={10}
+          blur={8}
           tint={0.28}
           className="pointer-events-auto rounded-[24px] border border-[#95B2B0]/25 py-14 text-center"
         >
@@ -121,7 +121,7 @@ export function PlacesPage() {
             return (
               <GlassCard
                 key={place.id}
-                blur={10}
+                blur={8}
                 tint={0.28}
                 onClick={() => {
                   if (hasCoordinates(place)) {
