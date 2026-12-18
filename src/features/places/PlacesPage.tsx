@@ -70,8 +70,8 @@ export function PlacesPage() {
     <div className="mx-auto max-w-6xl space-y-5">
       {/* Floating Header GlassCard */}
       <GlassCard
-        blur={3}
-        tint={0.58}
+        blur={10}
+        tint={0.28}
         className="pointer-events-auto rounded-[24px] border border-[#95B2B0]/25 p-5"
       >
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
@@ -101,8 +101,8 @@ export function PlacesPage() {
 
       {filteredPlaces.length === 0 ? (
         <GlassCard
-          blur={3}
-          tint={0.56}
+          blur={10}
+          tint={0.28}
           className="pointer-events-auto rounded-[24px] border border-[#95B2B0]/25 py-14 text-center"
         >
           <p className="font-editorial text-2xl text-[#F0F4F8]">No places in this category</p>
@@ -121,8 +121,8 @@ export function PlacesPage() {
             return (
               <GlassCard
                 key={place.id}
-                blur={3}
-                tint={0.58}
+                blur={10}
+                tint={0.28}
                 onClick={() => {
                   if (hasCoordinates(place)) {
                     setMapSelectedPlaceId(place.id);

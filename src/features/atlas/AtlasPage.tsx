@@ -75,8 +75,8 @@ export function AtlasPage() {
     <div className="flex min-h-[calc(100dvh-10rem)] flex-col justify-between gap-4 lg:min-h-[calc(100dvh-9rem)] lg:flex-row lg:items-start">
       {/* Floating Filter Strip (top-left, map remains open underneath) */}
       <GlassCard
-        blur={3}
-        tint={0.55}
+        blur={10}
+        tint={0.28}
         className="pointer-events-auto flex flex-wrap items-center gap-2.5 rounded-[22px] border border-[#95B2B0]/25 p-3"
       >
         <GlassSelect
@@ -116,7 +116,7 @@ export function AtlasPage() {
 
       {/* Floating Destination Inspector GlassCard (right side) */}
       <aside
-        className="pointer-events-auto flex max-h-[62vh] w-full flex-col overflow-hidden rounded-[26px] border border-[#95B2B0]/25 bg-[#0B1222]/85 lg:max-h-[calc(100dvh-10rem)] lg:w-[350px]"
+        className="pointer-events-auto flex max-h-[62vh] w-full flex-col overflow-hidden rounded-[26px] border border-[#95B2B0]/25 bg-[#0B1222]/55 lg:max-h-[calc(100dvh-10rem)] lg:w-[350px]"
       >
         {selectedPlace ? (
           <div className="flex min-h-0 flex-1 flex-col">
@@ -192,8 +192,10 @@ export function AtlasPage() {
                     return (
                       <Link key={j.id} to={`/journal/${j.id}`} className="block rounded-xl">
                         <GlassCard
-                          material="tinted"
-                          className="rounded-xl border border-[#95B2B0]/20 bg-[#0B1222]/55 p-3 transition-colors hover:border-[#C6EBBE]/40"
+                          material="clear"
+                          blur={10}
+                          tint={0.26}
+                          className="rounded-xl border border-[#95B2B0]/30 p-3 transition-colors hover:border-[#C6EBBE]/60"
                         >
                           <div className="flex items-center justify-between text-[11px] text-[#95B2B0]">
                             <span className="inline-flex items-center gap-1 font-medium text-[#F0F4F8]">

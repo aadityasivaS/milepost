@@ -44,7 +44,7 @@ export function JourneyDetailPage() {
   if (!journey) {
     return (
       <div className="flex min-h-[50vh] items-center justify-center">
-        <GlassCard className="pointer-events-auto p-8 text-center">
+        <GlassCard blur={10} tint={0.28} className="pointer-events-auto p-8 text-center">
           <p className="font-editorial text-2xl text-[#F0F4F8]">Journey not found</p>
           <div className="mt-4">
             <GlassButton size="md" material="clear" asChild>
@@ -158,8 +158,8 @@ export function JourneyDetailPage() {
       {/* Main Journey GlassCard */}
       <GlassCard
         live
-        blur={3}
-        tint={0.62}
+        blur={10}
+        tint={0.28}
         className="pointer-events-auto rounded-[28px] border border-[#95B2B0]/25 p-6 sm:p-8"
       >
         <div className="flex flex-wrap items-center gap-2.5">
@@ -245,8 +245,8 @@ export function JourneyDetailPage() {
       {geekMode ? (
         detailEntries.length > 0 ? (
           <GlassCard
-            blur={3}
-            tint={0.58}
+            blur={10}
+            tint={0.28}
             className="pointer-events-auto rounded-[24px] border border-[#95B2B0]/25 p-6"
           >
             <div className="mb-4 flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#C6EBBE]">
@@ -268,8 +268,8 @@ export function JourneyDetailPage() {
           </GlassCard>
         ) : (
           <GlassCard
-            blur={3}
-            tint={0.54}
+            blur={10}
+            tint={0.28}
             className="pointer-events-auto rounded-[22px] border border-[#95B2B0]/25 p-5 text-xs text-[#95B2B0]"
           >
             No technical details recorded for this journey yet.{" "}
@@ -286,8 +286,8 @@ export function JourneyDetailPage() {
       ) : (
         journey.geekDetails && (
           <GlassCard
-            blur={3}
-            tint={0.54}
+            blur={10}
+            tint={0.28}
             className="pointer-events-auto flex items-center justify-between rounded-[22px] border border-[#95B2B0]/25 px-5 py-3 text-xs text-[#95B2B0]"
           >
             <span>Technical metadata is saved and hidden while Geek Mode is off.</span>

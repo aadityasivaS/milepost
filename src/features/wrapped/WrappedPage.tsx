@@ -497,8 +497,8 @@ export function WrappedPage() {
       >
         <GlassCard
           live
-          blur={3}
-          tint={0.65}
+          blur={12}
+          tint={0.24}
           className="aspect-[4/5] w-full rounded-[28px] border border-[#95B2B0]/25 p-8 sm:p-10"
         >
           {activeSlide.content}

@@ -56,8 +56,8 @@ export function JournalPage() {
     <div className="mx-auto max-w-5xl space-y-5">
       {/* Floating Header & Filter GlassCard */}
       <GlassCard
-        blur={3}
-        tint={0.58}
+        blur={10}
+        tint={0.28}
         className="pointer-events-auto rounded-[24px] border border-[#95B2B0]/25 p-5"
       >
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
@@ -147,8 +147,8 @@ export function JournalPage() {
       {/* Journey GlassCard List */}
       {filtered.length === 0 ? (
         <GlassCard
-          blur={3}
-          tint={0.56}
+          blur={10}
+          tint={0.28}
           className="pointer-events-auto rounded-[24px] border border-[#95B2B0]/25 py-12 text-center"
         >
           <p className="font-editorial text-2xl text-[#F0F4F8]">No matching journeys</p>

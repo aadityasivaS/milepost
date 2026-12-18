@@ -33,7 +33,7 @@ export function OverviewPage() {
   if (!ready) {
     return (
       <div className="flex min-h-[60vh] items-center justify-center">
-        <GlassCard className="pointer-events-auto px-6 py-4">
+        <GlassCard blur={10} tint={0.28} className="pointer-events-auto px-6 py-4">
           <p className="font-editorial text-lg italic text-[#95B2B0]">Opening your yearbook…</p>
         </GlassCard>
       </div>
@@ -45,8 +45,8 @@ export function OverviewPage() {
       <div className="flex min-h-[72vh] items-center justify-center">
         <GlassCard
           live
-          blur={3}
-          tint={0.62}
+          blur={10}
+          tint={0.28}
           className="pointer-events-auto max-w-xl rounded-[28px] border border-[#95B2B0]/25 p-8 text-center sm:p-10"
         >
           <div className="mx-auto mb-5 flex size-12 items-center justify-center rounded-2xl bg-[#020887] text-[#C6EBBE]">
@@ -92,7 +92,7 @@ export function OverviewPage() {
       <GlassCard
         live
         blur={3}
-        tint={0.58}
+        tint={0.28}
         className="pointer-events-auto w-full rounded-[26px] border border-[#95B2B0]/25 p-6 lg:max-w-[430px]"
       >
         <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#95B2B0]">

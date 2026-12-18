@@ -95,6 +95,7 @@ export function AppShell({ children }: { children: ReactNode }) {
                 }
               }}
               controlsPosition="bottom-right"
+              preserveDrawingBuffer
               className="h-full w-full"
             />
           </Suspense>

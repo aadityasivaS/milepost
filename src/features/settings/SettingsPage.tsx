@@ -53,8 +53,8 @@ export function SettingsPage() {
   return (
     <div className="mx-auto max-w-3xl space-y-4">
       <GlassCard
-        blur={3}
-        tint={0.58}
+        blur={10}
+        tint={0.28}
         className="pointer-events-auto rounded-[24px] border border-[#95B2B0]/25 p-5"
       >
         <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#95B2B0]">
@@ -67,8 +67,8 @@ export function SettingsPage() {
 
       {/* Local-first privacy notice */}
       <GlassCard
-        blur={3}
-        tint={0.58}
+        blur={10}
+        tint={0.28}
         className="pointer-events-auto flex items-start gap-3 rounded-[24px] border border-[#C6EBBE]/30 p-5"
       >
         <ShieldCheck className="mt-0.5 size-5 shrink-0 text-[#C6EBBE]" />
@@ -82,8 +82,8 @@ export function SettingsPage() {
 
       {/* Geek Mode */}
       <GlassCard
-        blur={3}
-        tint={0.58}
+        blur={10}
+        tint={0.28}
         className="pointer-events-auto flex items-center justify-between gap-4 rounded-[24px] border border-[#95B2B0]/25 p-5"
       >
         <div className="space-y-1">
@@ -107,8 +107,8 @@ export function SettingsPage() {
 
       {/* Backup & restore */}
       <GlassCard
-        blur={3}
-        tint={0.58}
+        blur={10}
+        tint={0.28}
         className="pointer-events-auto space-y-4 rounded-[24px] border border-[#95B2B0]/25 p-5"
       >
         <div>
@@ -172,8 +172,8 @@ export function SettingsPage() {
 
       {/* Demo Data */}
       <GlassCard
-        blur={3}
-        tint={0.58}
+        blur={10}
+        tint={0.28}
         className="pointer-events-auto flex flex-wrap items-center justify-between gap-4 rounded-[24px] border border-[#95B2B0]/25 p-5"
       >
         <div>
@@ -202,8 +202,8 @@ export function SettingsPage() {
 
       {/* Danger Zone */}
       <GlassCard
-        blur={3}
-        tint={0.58}
+        blur={10}
+        tint={0.28}
         className="pointer-events-auto flex flex-wrap items-center justify-between gap-4 rounded-[24px] border border-[#E07A7A]/30 p-5"
       >
         <div>
